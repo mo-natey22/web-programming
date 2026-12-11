@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Gradebook</title>
+</head>
+<body>
+  <h1>Mini Gradebook</h1>
+
+  <form id="student-form">
+    <label for="name">Name</label>
+    <input type="text" id="name" required>
+
+    <label for="grade">Grade</label>
+    <input type="number" id="grade" min="0" max="100" required>
+
+    <label for="subject">Subject</label>
+    <input type="text" id="subject" required>
+
+    <button type="submit">Add student</button>
+  </form>
+
+  <p id="stats"></p>
+  <ul id="list"></ul>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
